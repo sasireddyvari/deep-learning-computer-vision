@@ -2,23 +2,16 @@
 
 Deep learning experiments covering neural network fundamentals, CNNs, object detection, segmentation, TensorFlow and PyTorch.
 
-**Status:** Learning reference.
+## Implemented capabilities
 
-## Problem and approach
-
-A structured collection for studying architectures from basic CNNs to more advanced vision tasks.
+- Developed notebooks and implementations covering CNNs, object detection and image segmentation.
+- Included TensorFlow, PyTorch and MICR extraction workflows.
 
 ## Architecture / workflow
 
 ```text
 Images or tensors → preprocessing → neural network → classification / detection / segmentation → evaluation
 ```
-
-## Advantages and trade-offs
-
-A structured collection for studying architectures from basic CNNs to more advanced vision tasks.
-
-Individual examples focus on learning and experimentation.
 
 ## Repository structure
 
@@ -28,7 +21,7 @@ Introductory deep learning and TensorFlow notebooks; `4.Convolution_Architecture
 
 Run individual examples in isolated compatible environments. TensorFlow 1.x examples may require legacy versions; avoid mixing those dependencies with current environments.
 
-## Reference illustrations
+## Illustrations
 
 ![image](https://user-images.githubusercontent.com/48015531/109976471-d3753a00-7d21-11eb-8d20-5eb6553d104e.png)
 
