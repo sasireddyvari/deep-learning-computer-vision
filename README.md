@@ -5,9 +5,9 @@ Deep learning experiments covering neural network fundamentals, CNNs, object det
 ## Implemented capabilities
 
 - Developed notebooks and implementations covering CNNs, object detection and image segmentation.
-- Included TensorFlow, PyTorch and MICR extraction workflows.
+- Implemented TensorFlow, PyTorch and MICR extraction workflows.
 
-## Architecture / workflow
+## Workflow
 
 ```text
 Images or tensors → preprocessing → neural network → classification / detection / segmentation → evaluation
